@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YH-rEcu3rd0s</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Courier+Prime&family=VT323&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --sky-blue: #a2d2ff;
+            --soft-pink: #ffafcc;
+            --hazy-purple: #cdb4db;
+            --grass-green: #bde0fe;
+            --shadow: rgba(0, 0, 0, 0.1);
+        }
+
+        body {
+            background-color: var(--sky-blue);
+            /* Fondo de nubes nostálgicas o ruido suave */
+            background-image: linear-gradient(rgba(162, 210, 255, 0.8), rgba(255, 175, 204, 0.5)), 
+                              url('https://www.transparenttextures.com/patterns/p6.png');
+            color: #4a4e69;
+            font-family: 'Courier Prime', monospace;
+            overflow-x: hidden;
+        }
+
+        /* Navbar tipo Windows 95 */
+        .navbar {
+            background-color: #d1d1d1 !important;
+            border-bottom: 3px solid #808080;
+            box-shadow: inset 2px 2px #fff, inset -2px -2px #404040;
+        }
+
+        .navbar-brand {
+            font-family: 'VT323', monospace;
+            font-size: 1.8rem;
+            color: #000 !important;
+        }
+
+        /* Títulos con brillo de sueño */
+        .dream-title {
+            font-size: 3.5rem;
+            color: white;
+            text-shadow: 0 0 10px rgba(255,255,255,0.8), 3px 3px 0px var(--hazy-purple);
+            filter: blur(0.5px);
+        }
+
+        /* Carrusel con efecto "Bloom" */
+        .carousel {
+            border: 15px solid #fff;
+            outline: 1px solid #ccc;
+            filter: saturate(0.8) sepia(0.2);
+            box-shadow: 0 10px 30px var(--shadow);
+        }
+
+        .carousel-control-prev-icon, .carousel-control-next-icon {
+            filter: invert(1); /* Flechas negras para que resalten en el blanco */
+        }
+
+        /* Cards como ventanas de error nostálgicas */
+        .card {
+            background-color: #f0f0f0;
+            border-radius: 0;
+            border: 2px solid #fff;
+            box-shadow: 5px 5px 0px #808080;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 10px 10px 0px var(--soft-pink);
+        }
+
+        .card-title {
+            background: linear-gradient(90deg, #000080, #1084d0);
+            color: white;
+            padding: 5px;
+            font-size: 0.9rem;
+            margin: -1rem -1rem 1rem -1rem;
+        }
+
+        /* Botones Interactivos */
+        .btn-dream {
+            background: #d1d1d1;
+            border: 2px solid #000;
+            box-shadow: inset 2px 2px #fff, inset -2px -2px #808080;
+            color: #000;
+            font-family: 'VT323', monospace;
+            font-size: 1.5rem;
+            padding: 5px 20px;
+        }
+
+        .btn-dream:active {
+            box-shadow: inset -2px -2px #fff, inset 2px 2px #808080;
+        }
+
+        /* Modal / Espacio Liminal */
+        .modal-content {
+            background: #fff;
+            border-radius: 0;
+            border: 4px double var(--hazy-purple);
+        }
+
+        .img-dream {
+            filter: blur(1px) brightness(1.1);
+            transition: 0.5s;
+        }
+
+        .img-dream:hover {
+            filter: blur(0px);
+        }
+
+        /* Tabla */
+        .table-dream {
+            background: rgba(255, 255, 255, 0.5);
+            backdrop-filter: blur(5px);
+            border: 1px solid white;
+        }
+
+        footer {
+            background: #000;
+            color: #fff;
+            padding: 50px 0;
+            margin-top: 100px;
+            font-style: italic;
+            opacity: 0.7;
+        }
+
+        /* Elemento decorativo: El Ojo */
+        .eye-decor {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            font-size: 2rem;
+            opacity: 0.3;
+            pointer-events: none;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="eye-decor">👁️</div>
+
+    <nav class="navbar navbar-expand-lg">
+        <div class="container">
+            <a class="navbar-brand" href="#">[ M3M0RIA_V1V4 - 1A de Febrer0]</a>
+            <div class="ms-auto small">Recuerdo_O1lv1d4d0.sys</div>
+        </div>
+    </nav>
+
+    <div class="container py-5">
+        <header class="text-center mb-5">
+            <h1 class="dream-title">La Amistad</h1>
+            <p class="fs-5 fw-light">Es muy real..</p>
+        </header>
+
+        <section class="mb-5 d-flex justify-content-center">
+            <div id="dreamCarousel" class="carousel slide w-75" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="img/yo y helena 2.jpg" class="d-block w-100" alt="S1" height="700px">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="img/helena 4.jpg" class="d-block w-100" alt="S2" height="700px">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="img/helena 5.jpg" class="d-block w-100" alt="S3" height="700px">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="img/helena 2.jpg" class="d-block w-100" alt="S3" height="700px">
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#dreamCarousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#dreamCarousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                </button>
+            </div>
+        </section>
+
+        <section class="row g-4 mb-5">
+            <div class="col-md-4">
+                <div class="card p-3 h-100">
+                    <div class="card-title">Explorar_Recuerdo.exe</div>
+                    <h3>Contacto</h3>
+                    <p>Fue de las primeras personas a las cuales pude abrirme y mostar mis emociones</p>
+                    <button class="btn-dream" data-bs-toggle="modal" data-bs-target="#dreamModal" onclick="showDream('img/yo y helena 4.jpg', 'P@RECE!0 F4M1L1AR=')">VER</button>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card p-3 h-100">
+                    <div class="card-title">Lazo.sys</div>
+                    <h3>Amistad</h3>
+                    <p>Ambos estuvimos, estamos y estaremos para el uno y el otro cuando sea necesario</p>
+                    <button class="btn-dream" data-bs-toggle="modal" data-bs-target="#dreamModal" onclick="showDream('img/yo y helena 5.jpg', 'NO --\D3SPI3rTEs/--')">VER</button>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card p-3 h-100">
+                    <div class="card-title">M3ns4j3.xtx</div>
+                    <h3>404 error</h3>
+                    <p>#/$#!!"#$4BR1R#/$#!!"#$</p>
+                    <br><br>
+                    <button class="btn-dream" data-bs-toggle="modal" data-bs-target="#dreamModal" onclick="showDream('img/yo y helena 3.jpg', 'M#CH4S GR4Ci@S -HELENA- P0R S#R M# 4mIg@')">...</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="mb-5">
+            <div class="table-responsive table-dream p-3">
+                <table class="table table-borderless text-center m-0">
+                    <thead>
+                        <tr class="border-bottom border-secondary">
+                            <th>DATO</th>
+                            <th>ESTADO</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Realidad</td>
+                            <td>D#fu$4</td>
+                        </tr>
+                        <tr>
+                            <td>Amistad</td>
+                            <td>3t3rn4</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </div>
+
+    <div class="modal fade" id="dreamModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content p-2">
+                <div class="modal-header border-0">
+                    <h5 class="modal-title fs-4" id="dTitle" style="font-family: 'VT323';">SUEÑO_FRAGMENTADO</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body text-center p-0">
+                    <img id="dImg" src="" class="img-fluid img-dream shadow-lg" alt="Liminal">
+                </div>
+                <div class="modal-footer border-0">
+                    <button type="button" class="btn-dream" data-bs-dismiss="modal">REGRESAR</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="text-center">
+        <div class="container">
+            <p>Hecho por: Yor%#&"#/"  h1RAM - ¿O fue alguien más?</p>
+            <p class="small">7odo 1o qu3 v3s s0n rec#erd#s /ecuper4d#s</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        function showDream(url, title) {
+            document.getElementById('dImg').src = url;
+            document.getElementById('dTitle').innerText = title;
+        }
+    </script>
+</body>
+</html>
